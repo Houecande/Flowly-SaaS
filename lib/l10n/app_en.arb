@@ -1,0 +1,19 @@
+{
+  "settings": "Settings",
+  "notifications": "Notifications",
+  "emailNotifications": "Email Notifications",
+  "emailNotifSub": "Get updates via email",
+  "pushNotifications": "Push Notifications",
+  "pushNotifSub": "Real-time browser alerts",
+  "deadlineReminders": "Deadline Reminders",
+  "deadlineNotifSub": "Alerts 24h before a deadline",
+  "appearance": "Appearance",
+  "darkMode": "Dark Mode",
+  "activeTheme": "Default active theme",
+  "language": "Language",
+  "about": "About",
+  "version": "Version",
+  "developedBy": "Developed by",
+  "contact": "Contact",
+  "timezone": "Timezone detected"
+}

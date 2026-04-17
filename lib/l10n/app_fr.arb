@@ -1,0 +1,19 @@
+{
+  "settings": "Paramètres",
+  "notifications": "Notifications",
+  "emailNotifications": "Notifications par email",
+  "emailNotifSub": "Recevez les mises à jour par email",
+  "pushNotifications": "Notifications push",
+  "pushNotifSub": "Alertes en temps réel dans le navigateur",
+  "deadlineReminders": "Rappels de deadline",
+  "deadlineNotifSub": "Alertes 24h avant une échéance",
+  "appearance": "Apparence",
+  "darkMode": "Mode sombre",
+  "activeTheme": "Thème actif par défaut",
+  "language": "Langue",
+  "about": "À propos",
+  "version": "Version",
+  "developedBy": "Développé par",
+  "contact": "Contact",
+  "timezone": "Fuseau horaire détecté"
+}
